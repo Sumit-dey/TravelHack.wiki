@@ -13,13 +13,13 @@
 | --- | --- | --- |
 | id | integer | not null, primary key|
 | userId | integer | not null, foreign key |
-| city | varchar| not null |
-| state | varchar| not null |
-| country | varchar| not null |
-| title| varchar| not null |
-| details| varchar| not null |
-| aboutThePlace | varchar| not null |
-| price | varchar | not null |
+| city | string | not null |
+| state | string | not null |
+| country | string| not null |
+| title| string| not null |
+| details| string| not null |
+| aboutThePlace | string| not null |
+| price | string| not null |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 * `userId` references `users` table
@@ -41,6 +41,6 @@
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
-| url | varchar | not null |
+| url | string| not null |
 | spotId | integer | not null, foreign key |
 * `spotId` references `spots` table
