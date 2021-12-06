@@ -1,1 +1,3 @@
-Welcome to the TravelHack wiki!
+# Welcome to the TravelHack wiki!
+
+# [Database Schema](./database.schema)
