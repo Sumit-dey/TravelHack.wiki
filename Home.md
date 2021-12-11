@@ -1,5 +1,5 @@
 # Welcome to the TravelHack wiki!
 
-## [Database Schema](./database.schema)
+## [Database Schema](./DatabaseSchema)
 Schema of the PostgresQL database
 
